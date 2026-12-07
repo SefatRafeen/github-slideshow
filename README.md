@@ -1,3 +1,11 @@
+# GitHub Learning Lab — Slideshow
+
+A robot-powered training repository for the GitHub Learning Lab course (Reveal.js slideshow).
+
+> This is a tutorial/course repo. The original learning-lab instructions follow below; the course bot communicates via Issues and Pull Requests.
+
+---
+
 # Your GitHub Learning Lab Repository for Introducing GitHub
 
 Welcome to **your** repository for your GitHub Learning Lab course. This repository will be used during the different activities that I will be guiding you through. See a word you don't understand? We've included an emoji 📖 next to some key terms. Click on it to see its definition.
